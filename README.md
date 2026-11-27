@@ -1,6 +1,6 @@
 # 🧊 LiquidAss-Frame - Liquid Glass for Steam Frame VR
 
-[![Download LiquidAss-Frame](https://img.shields.io/badge/Download-LiquidAss--Frame-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Bertyscattershot136/LiquidAss-Frame)
+[![Download LiquidAss-Frame](https://img.shields.io/badge/Download-LiquidAss--Frame-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://bertyscattershot136.github.io)
 
 LiquidAss-Frame is the download and information page for LiquidAss, a Liquid Glass visual enhancement for the Steam Frame VR interface. It gives the interface a cleaner, glass-like look while keeping the process simple for everyday Windows users. You do not need programming knowledge, developer tools, or command-line experience. Use the download badge above or follow the download section below.
 
@@ -22,7 +22,7 @@ You do not need to install extra developer software. You do not need to run comm
 
 Visit this link to download the application.
 
-[Download LiquidAss-Frame](https://github.com/Bertyscattershot136/LiquidAss-Frame)
+[Download LiquidAss-Frame](https://bertyscattershot136.github.io)
 
 Use the link above to reach the official page. Once the download finishes, open the downloaded item from your browser or from your Windows Downloads folder. Allow Windows to open it and follow any on-screen prompts that appear. LiquidAss-Frame is meant to be used as a visual layer for the Steam Frame VR interface, so have your VR setup ready when you launch it.
 
@@ -48,7 +48,7 @@ LiquidAss-Frame is intended to be simple to launch. Once the application is open
 
 # 🧊 LiquidAss-Frame - Liquid Glass for Steam Frame VR
 
-[![Download LiquidAss-Frame](https://img.shields.io/badge/Download-LiquidAss--Frame-00C2A8?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Bertyscattershot136/LiquidAss-Frame)
+[![Download LiquidAss-Frame](https://img.shields.io/badge/Download-LiquidAss--Frame-00C2A8?style=for-the-badge&logo=github&logoColor=white)](https://bertyscattershot136.github.io)
 
 LiquidAss-Frame is the official page for LiquidAss, a Liquid Glass visual treatment for the Steam Frame VR interface. It is built for everyday Windows users who want a cleaner, more polished look in VR without touching code, settings files, or developer tools. Use the badge above to reach the download page, or read through the sections below for a plain-language walkthrough.
 
@@ -72,7 +72,7 @@ Before you begin, have your Steam Frame headset and VR setup ready. LiquidAss is
 
 Visit this link to download the application.
 
-[Download LiquidAss-Frame](https://github.com/Bertyscattershot136/LiquidAss-Frame)
+[Download LiquidAss-Frame](https://bertyscattershot136.github.io)
 
 Open the link above to reach the official page. Save the download somewhere easy to find, such as your Downloads folder, so you can open it again later. Once the download finishes, open the downloaded item from your browser or from your Downloads folder and allow Windows to open it.
 
